@@ -1,4 +1,4 @@
---- Deploy the Stack with Portainer ---
+>>>>>> Deploy the Stack with Portainer <<<<<
 1. Access Portainer and navigate to the “Stacks” section 
 2. select “Add stack”. 
 3. Upload your .yml and .env file
