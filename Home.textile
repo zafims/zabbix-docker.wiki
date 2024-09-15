@@ -7,6 +7,7 @@
 
 
 http://your-servers-ip:8080
+
 You can log in the first time using the default Admin user.
 Username: Admin
 Password: zabbix
