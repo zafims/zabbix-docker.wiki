@@ -5,6 +5,13 @@
 3. Upload your .yml and .env file
 3.  “Deploy the stack”.
 
+
+http://your-servers-ip:8080
+You can log in the first time using the default Admin user.
+Username: Admin
+Password: zabbix
+
+
 Zabbix Agent:
 Version 1 (Basic Configuration)
 Zabbix agent installed without additional privileges.
@@ -20,10 +27,3 @@ Version 3 (Host Filesystem and /var/run Access)
 Zabbix agent within a container has access to the host’s entire filesystem and /var/run.
 Allows for comprehensive monitoring of the host system and Docker environment, including detailed system and Docker metrics.
 High security risk because of privileged access. Requires strict security control and monitoring to safeguard the system.
-
-
-
-http://your-servers-ip:8080
-You can log in the first time using the default Admin user.
-Username: Admin
-Password: zabbix
